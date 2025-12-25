@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Créer une tache - Task Manager</title>
+    <link rel="stylesheet" th:href="@{/createTask.css}">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Créer une tâche</h2>
+
+    <form th:action="@{/tasks/create}" method="post">
+
+        <div>
+            <label>Titre de la tâche</label>
+            <input type="text" id="title" name="title" required placeholder="Entrez le titre de votre tâche">
+        </div>
+
+        <button type="submit" class="btn">Enregistrer</button>
+
+    </form>
+
+    <div class="nav-links">
+        <a th:href="@{/tasks}">← Retour</a>
+    </div>
+</div>
+
+</body>
+
+</html>

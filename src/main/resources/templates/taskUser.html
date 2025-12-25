@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager</title>
+    <link rel="stylesheet" th:href="@{/taskUser.css}">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Ma tache</h2>
+
+    <div th:if="${userTask != null}">
+        <table>
+            <thead>
+            <tr>
+                <th>Titre</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td th:text="${userTask.title}"></td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div th:if="${userTask == null}" class="message info">
+        <p>Aucune tache trouvée.</p>
+        <div class="nav-links">
+        <a th:href="@{/tasks/createForm}" class="btn">+ Créer une tache</a>
+        
+        </div>
+    </div>
+
+    <div class="nav-links">
+        <a th:href="@{/logout}">Se déconnecter</a>
+    </div>
+
+    
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - Task Manager</title>
+    <link rel="stylesheet" th:href="@{/index.css}">
+</head>
+<body>
+<div class="container welcome">
+    <h1>Bienvenue sur Task Manager</h1>
+    <p>Gérez vos taches efficacement</p>
+    <div class="nav-links">
+        <a th:href="@{/login}" class="btn">Se connecter</a>
+    </div>
+</div>
+</body>
+</html>

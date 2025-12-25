@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Succès - Task Manager</title>
+    <link rel="stylesheet" th:href="@{/success.css}">
+</head>
+<body>
+
+<div class="container">
+    <div class="message success">
+        <h3>Tache créée avec succès !</h3>
+        <p>la tache : <strong th:text="${task.title}"></strong></p>
+    </div>
+
+    <div class="nav-links">
+        <a th:href="@{/tasks}" class="btn">Voir ma tache</a>
+    </div>
+</div>
+
+</body>
+</html>

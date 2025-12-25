@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager Admin</title>
+    <link rel="stylesheet" th:href="@{/tasksAdmin.css}">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Toutes les taches</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Titre</th>
+            <th>Utilisateur</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="task : ${tasks}">
+            <td th:text="${task.title}"></td>
+            <td th:text="${task.user.username}"></td>
+        </tr>
+        </tbody>
+    </table>
+
+    <div class="nav-links">
+        <a th:href="@{/logout}">Se déconnecter</a>
+    </div>
+</div>
+
+</body>
+
+</html>
